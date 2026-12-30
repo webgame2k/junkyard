@@ -4,7 +4,6 @@ Dump of mini "projects" I'm making
 
 - **cheating.py** - shitty edge reward point thing
 - **edging.py** - edit of cheating.py
-- **filething.c** - some base64 code thing ??? idek
 - **helloworldslop.cpp** - C++ template
 - **htmlsrcdl.py** - HTML Source Code Downloader
 - **ssbrpgthing.c** - Text-based, Turn-based Super Smash Bros. (W.I.P.)
